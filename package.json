@@ -1,0 +1,39 @@
+{
+  "name": "decixa",
+  "version": "0.1.0",
+  "description": "CLI for Decixa — discover x402-enabled APIs from your terminal",
+  "keywords": [
+    "decixa",
+    "api-discovery",
+    "x402",
+    "ai-agents",
+    "cli"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "decixa": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "decixa-sdk": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/koki-socialgist/decixa-cli.git"
+  }
+}
